@@ -1,0 +1,12 @@
+{
+  "slug": "houston-audit",
+  "nodeId": "houston-audit",
+  "title": "Houston spending audit",
+  "shortLabel": "Houston audit",
+  "question": "Where does Houston's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-houston-audit",
+  "benchmarkToolsSha": null
+}
